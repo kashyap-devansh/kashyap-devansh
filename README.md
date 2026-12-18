@@ -1,223 +1,92 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:16213e,100:0d0d0d&height=200&section=header&text=Hey%2C%20I'm%20Devansh%20%F0%9F%91%8B&fontSize=42&fontColor=bb86fc&animation=fadeIn&fontAlignY=42&desc=CS%20Student%20%7C%20Systems%20Programmer%20%7C%20Language%20Designer&descAlignY=62&descSize=15&descColor=a0a0c0" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:16213e,100:0d0d0d&height=170&section=header&text=Devansh%20Kashyap&fontSize=44&fontColor=bb86fc&animation=fadeIn&fontAlignY=38&desc=I%20rebuild%20the%20tools%20I%20use%2C%20to%20learn%20how%20they%20work&descAlignY=60&descSize=15&descColor=a0a0c0" width="100%"/>
+
+  <a href="https://devanshkashyap.vercel.app"><img src="https://img.shields.io/badge/Portfolio-devanshkashyap.vercel.app-bb86fc?style=flat-square&labelColor=16213e"/></a>
+  <img src="https://img.shields.io/badge/CS-Year_2-7c7cad?style=flat-square&labelColor=16213e"/>
+  <img src="https://img.shields.io/badge/Arch_Linux-Neovim-7c7cad?style=flat-square&labelColor=16213e&logo=archlinux&logoColor=bb86fc"/>
 </div>
 
 <br>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=BB86FC&center=true&vCenter=true&width=680&lines=I+build+from+scratch+to+understand+the+depth.;Database+engines.+Interpreters.+Text+editors.;Year+2+CS+%E2%80%94+but+I+don%27t+wait+to+start.)](https://git.io/typing-svg)
+I'm a second-year CS student. I learn a topic by building the thing it describes, without libraries. So far that has been a database engine, a programming language, a text editor and a few other tools, mostly in **C and C++**. Lately I've also been building for the browser: an algorithm visualizer and a mixed-reality app for a phone in a VR box.
 
 <br>
 
-![](https://img.shields.io/badge/Year_2_CS-bb86fc?style=for-the-badge&labelColor=16213e)
-&nbsp;
-![](https://img.shields.io/badge/C_%2F_C%2B%2B-7c7cad?style=for-the-badge&labelColor=16213e)
-&nbsp;
-![](https://img.shields.io/badge/Always_Building-bb86fc?style=for-the-badge&labelColor=16213e)
+## What I've built
 
-</div>
+### Systems: C / C++, no third-party libraries
+
+| Project | What it is | What's inside |
+|:--|:--|:--|
+| **[Ark](https://github.com/kashyap-devansh/Ark)** <br><sub>C++</sub> | A SQL-like database engine | Hand-written tokenizer → recursive-descent parser → typed tables. Full CRUD, with tables saved to disk. |
+| **[Curio](https://github.com/kashyap-devansh/Curio)** <br><sub>C</sub> | An interpreted programming language | Its own tokenizer, symbol table and control flow. The interpreter is split into modules, with each stage kept separate. |
+| **[Scrive](https://github.com/kashyap-devansh/Scrive)** <br><sub>C++</sub> | A Vim-style terminal text editor | Raw-mode terminal I/O, modal editing, its own screen rendering, keymaps you can change, and saving files to disk. |
+| **[Ledger](https://github.com/kashyap-devansh/Ledger)** <br><sub>C</sub> | A terminal inventory-management system | Logins with roles, products and suppliers, a cart, and order tracking, all stored in files. |
+| **[UNO Engine](https://github.com/kashyap-devansh/uno-engine)** <br><sub>C++</sub> | The UNO card game in the terminal | A card hierarchy built on polymorphism, game-state management and the full 108-card deck. |
+
+### Web: built for people to use
+
+| Project | What it is | Try it |
+|:--|:--|:--|
+| **[DSA/Animator](https://github.com/kashyap-devansh/dsa-animator)** | An algorithm visualizer that runs the real code and highlights each line as it executes. You can step forward and back, change the speed, shuffle the input and watch live counts of comparisons and swaps. | [**Live ↗**](https://dsa-animator-kappa.vercel.app) |
+| **[VisionBox](https://github.com/kashyap-devansh/vision-box)** | Mixed reality on an Android phone in a cheap VR box. App windows float over the camera view of your room, and you use them with hand tracking: point at a button, pinch to grab, open your palm for the app menu. | [**Live ↗**](https://kashyap-devansh.github.io/vision-box/) |
+| **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** | My personal site. | [**Live ↗**](https://devanshkashyap.vercel.app) |
 
 <br>
 
----
+## What I know, and where I used it
+
+| Area | Concepts | Used in |
+|:--|:--|:--|
+| **Parsing & language implementation** | Tokenizing, recursive-descent parsing, symbol tables, interpreting a program | Curio, Ark |
+| **Databases** | How a query engine runs a query, typed storage, saving data to disk · writing SQL in MySQL | Ark, MySQL |
+| **Low-level / terminal programming** | Raw terminal mode, escape codes, drawing the screen, handling key presses | Scrive |
+| **Object-oriented design in C++** | Polymorphism, class hierarchies, game state | UNO Engine, Scrive |
+| **Data structures & algorithms** | Sorting, linked lists, stacks, trees, red-black trees · going through each step of an algorithm | DSA/Animator, coursework |
+| **Frontend** | Vanilla JS, CSS motion, installable web apps (PWAs), camera and hand tracking in the browser · learning React | DSA/Animator, VisionBox |
+| **Scripting** | Python for scripts and quick tools | — |
 
 <br>
 
-<img align="right" height="185" src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" />
+## Stack
 
-### `> whoami`
+<p align="center">
+  <b>Systems</b><br><br>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,arch,bash&theme=dark" />
+  <br><br>
+  <b>Data & web</b><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,html,css,js,react&theme=dark" />
+  <br><br>
+  <b>Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=neovim,git,github,vercel&theme=dark" />
+</p>
 
-```cpp
-class Devansh {
-   string role     = "CS Student · Year 2";
-   string focus    = "Systems Programming & Language Design";
-   string approach = "Build from scratch. Understand everything.";
-   string stack[]  = { "C", "C++", "Linux", "Build things from scratch" };
-};
+<br>
+
+## Right now
+
+```text
+learning   →  compilers (going beyond Curio's interpreter), React, MySQL
+practicing →  DSA, every day
+offline    →  gaming (non-negotiable) · anime (between segfaults)
 ```
 
-<br clear="both"/>
-
 <br>
 
----
-
-<br>
-
-### `> about.exe`
-
-<br>
+## Activity
 
 <div align="center">
-
-| | | |
-|:---:|:---|:---|
-| 📖 | **studying** | Data Structures & Algorithms |
-| 🔧 | **building** | System-style tools in C / C++ |
-| 🧠 | **learning** | Interpreters, compilers & React |
-| 🖥️ | **environment** | Neovim · Omarchy · Arch Linux |
-| 🎮 | **offline** | Gaming *(non-negotiable)* |
-| 📺 | **buffering** | Anime *(between segfaults)* |
-
-</div>
-
-<br>
-
----
-
-<br>
-
-### `> things I've built`
-
-<br>
-
-<div align="center">
-
-<p>The best ones so far — written from scratch, no shortcuts, no tutorials.</p>
-
-<br>
-
-<table border="0" cellpadding="18">
-<tr>
-
-<td align="center" valign="top" width="33%">
-
-[![Ark](https://github-readme-stats.vercel.app/api/pin/?username=kashyap-devansh&repo=Ark&theme=transparent&bg_color=0d0d0d&border_color=bb86fc&title_color=bb86fc&text_color=c0c0c0&icon_color=bb86fc)](https://github.com/kashyap-devansh/Ark)
-
-<h4>A SQL-like database engine in C++</h4>
-
-Hand-written tokenizer · Recursive descent parser · Typed tables · Full CRUD · File persistence · Zero dependencies
-
-<br>
-
-![](https://img.shields.io/badge/C%2B%2B-bb86fc?style=flat-square&labelColor=16213e)
-![](https://img.shields.io/badge/Database_Engine-7c7cad?style=flat-square&labelColor=16213e)
-
-</td>
-
-<td align="center" valign="top" width="33%">
-
-[![Curio](https://github-readme-stats.vercel.app/api/pin/?username=kashyap-devansh&repo=Curio&theme=transparent&bg_color=0d0d0d&border_color=bb86fc&title_color=bb86fc&text_color=c0c0c0&icon_color=bb86fc)](https://github.com/kashyap-devansh/Curio)
-
-<h4>A custom programming language in C</h4>
-
-Own tokenizer · Symbol table · Control flow · Modular interpreter architecture · A full language from nothing
-
-<br>
-
-![](https://img.shields.io/badge/C-bb86fc?style=flat-square&labelColor=16213e)
-![](https://img.shields.io/badge/Interpreter-7c7cad?style=flat-square&labelColor=16213e)
-
-</td>
-
-<td align="center" valign="top" width="33%">
-
-[![Scrive](https://github-readme-stats.vercel.app/api/pin/?username=kashyap-devansh&repo=Scrive&theme=transparent&bg_color=0d0d0d&border_color=bb86fc&title_color=bb86fc&text_color=c0c0c0&icon_color=bb86fc)](https://github.com/kashyap-devansh/Scrive)
-
-<h4>A Vim-like terminal text editor in C++</h4>
-
-Modal editing · Raw terminal I/O · Cursor navigation · Built from the ground up · Not a wrapper — a reimplementation
-
-<br>
-
-![](https://img.shields.io/badge/C%2B%2B-bb86fc?style=flat-square&labelColor=16213e)
-![](https://img.shields.io/badge/Text_Editor-7c7cad?style=flat-square&labelColor=16213e)
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
-<br>
-
----
-
-<br>
-### `> stack --show`
-
-<br>
-
-<div align="center">
-
-#### Systems
-
-<br>
-
-<img src="https://img.icons8.com/?size=100&id=shQTXiDQiQVR&format=png&color=000000" height="65" title="C"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="56" title="C++"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/archlinux/1793D1" height="56" title="Arch Linux"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" height="56" title="Neovim"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="56" title="Git"/>
-
-<br><br>
-
-#### Web
-
-<br>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="52" title="HTML5"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="52" title="CSS3"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="52" title="JavaScript"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="52" title="React"/>
-
-</div>
-
-<br>
-
----
-
-<br>
-
-### `> activity --graph`
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=kashyap-devansh&theme=transparent&hide_border=true&ring=bb86fc&fire=bb86fc&currStreakLabel=bb86fc&sideLabels=a0a0c0&dates=606080&currStreakNum=e0e0e0&sideNums=e0e0e0" height="145"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api?username=kashyap-devansh&show_icons=true&theme=transparent&hide_border=true&title_color=bb86fc&icon_color=bb86fc&text_color=a0a0c0&bg_color=0d0d0d" height="145"/>
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/kashyap-devansh/kashyap-devansh/output/snake.svg" alt="Snake animation" />
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-
-*`// the best way to learn is to build`*
-
-<br>
-
-**"I build from scratch to understand how things work beneath the surface."**
-
-*— Devansh Kashyap*
-
-<br>
-
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=kashyap-devansh.kashyap-devansh&style=flat-square&color=bb86fc&labelColor=16213e)
-
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=kashyap-devansh&theme=transparent&hide_border=true&ring=bb86fc&fire=bb86fc&currStreakLabel=bb86fc&sideLabels=a0a0c0&dates=606080&currStreakNum=e0e0e0&sideNums=e0e0e0" height="150"/>
+  <br><br>
+  <img src="https://raw.githubusercontent.com/kashyap-devansh/kashyap-devansh/output/snake.svg" alt="Contribution snake" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:16213e,100:0d0d0d&height=120&section=footer&animation=fadeIn" width="100%"/>
+  <sub><i>// the best way to learn is to build</i></sub>
+  <br><br>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=kashyap-devansh.kashyap-devansh&style=flat-square&color=bb86fc&labelColor=16213e"/>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:16213e,100:0d0d0d&height=100&section=footer" width="100%"/>
