@@ -48,7 +48,7 @@ learning   React, compilers
 ## `$ git log --recent`
 
 <!--ACTIVITY:START-->
-`Dec 18` &nbsp; **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** &nbsp;·&nbsp; Show site name and icon in Google results<br>
+`Dec 18` &nbsp; **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** &nbsp;·&nbsp; Use real screen recordings for the DSA/Animator preview<br>
 `Dec 16` &nbsp; **[vision-box](https://github.com/kashyap-devansh/vision-box)** &nbsp;·&nbsp; Follow mode that holds still; one size control like SK Vi...<br>
 `Dec 13` &nbsp; **[Curio](https://github.com/kashyap-devansh/Curio)** &nbsp;·&nbsp; Release 0.12.1: not works exactly like !<br>
 `Nov 28` &nbsp; **[dsa-animator](https://github.com/kashyap-devansh/dsa-animator)** &nbsp;·&nbsp; Add graph, red-black tree and linked list visualizers, ne...<br>
