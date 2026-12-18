@@ -1,65 +1,64 @@
-```text
-                  .                    devansh@github
-                 /^\                   ──────────────────────────────────────
-                /   \                  role      CS student, year 2
-               /^.   \                 builds    databases · languages · editors
-              /  .-.  \                approach  from scratch, no libraries
-             /  (   ) _\               os        Arch Linux (Omarchy)
-            / _.~   ~._^\              editor    Neovim
-           /.^         ^.\             langs     C · C++ · Python · SQL · JS
-                                       uptime    still debugging
-```
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Terminal: whoami → Devansh Kashyap, CS student, year 2. I learn a topic by building the thing it's about." />
+</p>
 
-### I learn a topic by building the thing it's about.
-
-When I wanted to know how databases work, I wrote one. Same with programming languages, and with the editor I type in.
-All of it is in C and C++, with no libraries doing the hard part for me.
+<p align="center">
+  <a href="https://devanshkashyap.vercel.app"><b>portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://dsa-animator-kappa.vercel.app"><b>dsa/animator</b></a> &nbsp;·&nbsp;
+  <a href="https://kashyap-devansh.github.io/vision-box/"><b>visionbox</b></a>
+</p>
 
 <br>
 
 ## `$ ls ~/best`
 
-#### 🗄️ [Ark](https://github.com/kashyap-devansh/Ark): a database engine in C++
-You type SQL-like queries and it runs them on typed tables saved to disk.
-The tokenizer, the recursive-descent parser and the storage layer are all written by hand.
-> **What it taught me:** what really happens between typing `SELECT` and getting rows back.
+<sub>Each card shows what the project does. These are the four I'm proudest of.</sub>
 
-#### 🧪 [Curio](https://github.com/kashyap-devansh/Curio): a programming language in C
-A language I designed and built myself. Its interpreter has its own tokenizer, symbol table and control flow, split into separate modules.
-> **What it taught me:** scope, state, and how code text becomes something a machine runs.
-
-#### ✏️ [Scrive](https://github.com/kashyap-devansh/Scrive): a Vim-style text editor in C++
-Modal editing in the terminal, drawn with raw-mode I/O and escape codes. It has keymaps you can change and saves files to disk.
-> **What it taught me:** how much work hides behind a cursor moving one character.
-
-#### 🎞️ [DSA/Animator](https://github.com/kashyap-devansh/dsa-animator): watch algorithms run · [live ↗](https://dsa-animator-kappa.vercel.app)
-A visualizer that runs the real code and highlights each line as it executes. You can step backward, change the speed and shuffle the input.
-> **What it taught me:** if you can't animate an algorithm one step at a time, you don't understand it yet.
-
-<sub>More on my <a href="https://devanshkashyap.vercel.app">portfolio</a>, including VisionBox, mixed reality for a phone in a VR box.</sub>
+<p align="center">
+  <a href="https://github.com/kashyap-devansh/Ark"><img src="assets/ark.svg" width="49%" alt="Ark: a SQL query typed, tokenized, parsed and executed into a result table" /></a>
+  <a href="https://github.com/kashyap-devansh/Curio"><img src="assets/curio.svg" width="49%" alt="Curio: a factorial program running line by line while its symbol table updates" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/kashyap-devansh/Scrive"><img src="assets/scrive.svg" width="49%" alt="Scrive: moving in normal mode, typing in insert mode, saving with :w" /></a>
+  <a href="https://github.com/kashyap-devansh/dsa-animator"><img src="assets/dsa-animator.svg" width="49%" alt="DSA/Animator: bubble sort with the code line and counters in sync" /></a>
+</p>
 
 <br>
 
 ## `$ cat skills.txt`
 
 ```text
-strong   C, C++  ·  pointers, memory, OOP, file I/O, terminal programming
-         parsing ·  tokenizers, recursive descent, symbol tables, interpreters
-         DSA     ·  arrays → trees → red-black trees, practised daily
+strong     C, C++   →  pointers, memory, OOP, file I/O, raw terminal programming
+           parsing  →  tokenizers, recursive descent, symbol tables, interpreters
+           DSA      →  arrays to red-black trees, practised every day
 
-using    Python  ·  scripts and small tools
-         MySQL   ·  schemas, joins, queries (the real version of what Ark imitates)
-         Web     ·  HTML, CSS, JavaScript
+using      Python   →  scripts and small tools
+           MySQL    →  schemas, joins, queries (the real thing Ark imitates)
+           Web      →  HTML, CSS, JavaScript
 
-learning React, compilers
+learning   React, compilers
 ```
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,mysql,js,react,linux,arch,neovim,git&theme=dark&perline=10" />
 </p>
 
 <br>
 
+## `$ git log --recent`
+
+<!--ACTIVITY:START-->
+`Dec 18` &nbsp; **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** &nbsp;·&nbsp; Show site name and icon in Google results<br>
+`Dec 16` &nbsp; **[vision-box](https://github.com/kashyap-devansh/vision-box)** &nbsp;·&nbsp; Follow mode that holds still; one size control like SK Vi...<br>
+`Dec 13` &nbsp; **[Curio](https://github.com/kashyap-devansh/Curio)** &nbsp;·&nbsp; Release 0.12.1: not works exactly like !<br>
+`Nov 28` &nbsp; **[dsa-animator](https://github.com/kashyap-devansh/dsa-animator)** &nbsp;·&nbsp; Add graph, red-black tree and linked list visualizers, ne...<br>
+`May 23` &nbsp; **[Ledger](https://github.com/kashyap-devansh/Ledger)** &nbsp;·&nbsp; Revamp README with detailed project information<br>
+<!--ACTIVITY:END-->
+
+<sub>Updates itself every 6 hours.</sub>
+
+<br>
+
 <img src="https://raw.githubusercontent.com/kashyap-devansh/kashyap-devansh/output/snake.svg" alt="contribution snake" width="100%" />
 
-<sub><code>// offline: gaming (non-negotiable) · anime (between segfaults)</code></sub>
+<p align="center"><sub><code>// offline: gaming (non-negotiable) · anime (between segfaults)</code></sub></p>
