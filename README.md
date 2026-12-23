@@ -48,9 +48,9 @@ learning   React, compilers
 ## `$ git log --recent`
 
 <!--ACTIVITY:START-->
+`Dec 23` &nbsp; **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** &nbsp;·&nbsp; Add crawlable name content and richer Person schema for n...<br>
 `Dec 21` &nbsp; **[vision-box](https://github.com/kashyap-devansh/vision-box)** &nbsp;·&nbsp; VR: same ad card in both eyes, skip by reload, own YouTub...<br>
 `Dec 21` &nbsp; **[omarchy-rice](https://github.com/kashyap-devansh/omarchy-rice)** &nbsp;·&nbsp; Retake yazi screenshot with a clear search row<br>
-`Dec 18` &nbsp; **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** &nbsp;·&nbsp; Use real screen recordings for the DSA/Animator preview<br>
 `Dec 13` &nbsp; **[Curio](https://github.com/kashyap-devansh/Curio)** &nbsp;·&nbsp; Release 0.12.1: not works exactly like !<br>
 `Nov 28` &nbsp; **[dsa-animator](https://github.com/kashyap-devansh/dsa-animator)** &nbsp;·&nbsp; Add graph, red-black tree and linked list visualizers, ne...<br>
 <!--ACTIVITY:END-->
