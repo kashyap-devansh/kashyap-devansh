@@ -48,7 +48,7 @@ learning   React, compilers
 ## `$ git log --recent`
 
 <!--ACTIVITY:START-->
-`Dec 27` &nbsp; **[vision-box](https://github.com/kashyap-devansh/vision-box)** &nbsp;·&nbsp; Fix the five P0 problems from the audit; checklist in FIX...<br>
+`Dec 28` &nbsp; **[vision-box](https://github.com/kashyap-devansh/vision-box)** &nbsp;·&nbsp; Fingertip cursor: one filter and short, bounded predictio...<br>
 `Dec 23` &nbsp; **[Portfolio](https://github.com/kashyap-devansh/Portfolio)** &nbsp;·&nbsp; Add crawlable name content and richer Person schema for n...<br>
 `Dec 21` &nbsp; **[omarchy-rice](https://github.com/kashyap-devansh/omarchy-rice)** &nbsp;·&nbsp; Retake yazi screenshot with a clear search row<br>
 `Dec 13` &nbsp; **[Curio](https://github.com/kashyap-devansh/Curio)** &nbsp;·&nbsp; Release 0.12.1: not works exactly like !<br>
